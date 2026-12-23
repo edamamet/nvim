@@ -1,5 +1,5 @@
 require("config.config")
 require("config.lazy")
 
--- COLOR
+vim.o.background = "dark"
 vim.cmd.colorscheme("gruvbox")
